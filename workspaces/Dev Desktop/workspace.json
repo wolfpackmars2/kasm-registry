@@ -1,5 +1,5 @@
 {
-  "description": "Ubuntu 24.04: Xfce desktop image with VS Code and Docker-in-Docker.",
+  "description": "Ubuntu 24.04: Xfce desktop image with VS Code and Docker-in-Docker. View dockerfile at https://github.com/wolfpackmars2/docker-image-sources",
   "docker_registry": "https://index.docker.io/v1/",
   "image_src": "ubuntu_linux.svg",
   "run_config": {
@@ -22,7 +22,10 @@
       "available_tags": [
         "1.18.0",
         "1.18.0-latest",
-        "1.18.0-daily"
+        "1.18.0-daily",
+        "1.19.0",
+        "1.19.0-latest",
+        "1.19.0-daily"
       ]
     }
   ]
