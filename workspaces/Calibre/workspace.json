@@ -18,6 +18,17 @@
         "1.18.0",
         "1.18.0-latest"
       ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sgroesz/kasm-calibre:1.19.0-latest",
+      "cores": 2,
+      "memory": 2048,
+      "uncompressed_size_mb": 3200,
+      "available_tags": [
+        "1.19.0",
+        "1.19.0-latest"
+      ]
     }
   ]
 }

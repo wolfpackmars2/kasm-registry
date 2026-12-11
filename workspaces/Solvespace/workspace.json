@@ -18,6 +18,19 @@
         "1.18.0",
         "1.18.0-latest"
       ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sgroesz/kasm-solvespace:1.19.0-latest",
+      "cores": 2,
+      "memory": 2048,
+      "uncompressed_size_mb": 1234,
+      "available_tags": [
+        "1.19.0",
+        "1.19.0-latest",
+        "1.19.0-daily",
+        "1.19.0-latest-pss"
+      ]
     }
   ]
 }
