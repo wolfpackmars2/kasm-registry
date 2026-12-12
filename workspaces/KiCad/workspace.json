@@ -1,0 +1,26 @@
+{
+  "description": "KiCad: open-source electronics design suite (schematic capture, PCB layout, 3D viewer, Gerber output). View dockerfile at https://github.com/wolfpackmars2/docker-image-sources",
+  "docker_registry": "https://index.docker.io/v1/",
+  "image_src": "kicad.png",
+  "categories": [
+    "Productivity",
+    "Development"
+  ],
+  "friendly_name": "KiCad",
+  "architecture": [
+    "amd64"
+  ],
+  "cores": 2,
+  "memory": 4096,
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "sgroesz/kasm-kicad:1.19.0-latest",
+      "uncompressed_size_mb": 0,
+      "available_tags": [
+        "1.19.0",
+        "1.19.0-latest"
+      ]
+    }
+  ]
+}
