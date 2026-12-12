@@ -9,6 +9,8 @@
   "architecture": [
     "amd64"
   ],
+  "cores": 2,
+  "memory": 2048,
   "compatibility": [
     {
       "version": "1.18.x",
@@ -22,9 +24,7 @@
     {
       "version": "1.19.x",
       "image": "sgroesz/kasm-calibre:1.19.0-latest",
-      "cores": 2,
-      "memory": 2048,
-      "uncompressed_size_mb": 3200,
+      "uncompressed_size_mb": 4906,
       "available_tags": [
         "1.19.0",
         "1.19.0-latest"

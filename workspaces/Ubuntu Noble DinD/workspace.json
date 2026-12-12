@@ -12,12 +12,12 @@
   "architecture": [
     "amd64"
   ],
+  "cores": 4,
+  "memory": 4096,
   "compatibility": [
     {
       "version": "1.18.x",
       "image": "sgroesz/ubuntu-noble-dind-kasm:1.18.0-current",
-      "cores": 4,
-      "memory": 4096,
       "uncompressed_size_mb": 1234,
       "available_tags": [
         "1.18.0",

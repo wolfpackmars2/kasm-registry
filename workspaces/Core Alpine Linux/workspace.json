@@ -18,12 +18,12 @@
   "architecture": [
     "amd64"
   ],
+  "cores": 2,
+  "memory": 2048,
   "compatibility": [
     {
       "version": "1.18.x",
       "image": "kasmweb/core-alpine-321:1.18.0-rolling-daily",
-      "cores": 2,
-      "memory": 2048,
       "uncompressed_size_mb": 948,
       "available_tags": [
         "1.18.0",

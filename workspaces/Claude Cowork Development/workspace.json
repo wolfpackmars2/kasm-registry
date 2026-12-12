@@ -21,12 +21,12 @@
     "amd64"
   ],
   "notes": "Requires /dev/kvm and /dev/vhost-vsock on the selected Kasm agent, the host vhost_vsock kernel module, and device GIDs matching the sgx/kvm groups in the image. This grants the workspace direct hardware virtualization access. Run cowork-kasm-diagnose inside the workspace before starting Cowork.",
+  "cores": 4,
+  "memory": 8192,
   "compatibility": [
     {
       "version": "1.18.x",
       "image": "sgroesz/kasm-noble-cowork-dev-desktop:1.18.0-latest",
-      "cores": 4,
-      "memory": 8192,
       "uncompressed_size_mb": 6600,
       "available_tags": [
         "1.18.0-latest"
