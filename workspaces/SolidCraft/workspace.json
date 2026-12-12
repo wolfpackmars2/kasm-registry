@@ -1,0 +1,26 @@
+{
+  "description": "SolidCraft: open-source parametric 3D CAD (sketches with a constraint solver, feature timeline, assemblies, sheet metal; STEP, IGES, 3MF, STL, OBJ). Runs on the CPU software renderer when no GPU is assigned. View dockerfile at https://github.com/wolfpackmars2/docker-image-sources",
+  "docker_registry": "https://index.docker.io/v1/",
+  "image_src": "solidcraft.png",
+  "categories": [
+    "Productivity",
+    "Development"
+  ],
+  "friendly_name": "SolidCraft",
+  "architecture": [
+    "amd64"
+  ],
+  "cores": 2,
+  "memory": 4096,
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "sgroesz/kasm-solidcraft:1.19.0-latest",
+      "uncompressed_size_mb": 4443,
+      "available_tags": [
+        "1.19.0",
+        "1.19.0-latest"
+      ]
+    }
+  ]
+}
